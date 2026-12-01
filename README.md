@@ -1,21 +1,16 @@
-<!-- 🌸 SAKSHI ATOLE | GITHUB PROFILE README -->
+\<!-- 🌸 SAKSHI ATOLE | GITHUB PROFILE README -->
 
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e7,50:e8b4b8,100:c9a0a0&height=200&section=header&text=Sakshi%20Atole&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20%7C%20Blockchain%20%7C%20Web3%20Developer&descAlignY=55&descSize=16" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:ffd6e7,50\:e8b4b8,100\:c9a0a0&height=200&section=header&text=Sakshi%20Atole&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20%7C%20Blockchain%20%7C%20Web3%20Developer&descAlignY=55&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0\:ffd6e7,50\:e8b4b8,100\:c9a0a0\&height=200\&section=header\&text=Sakshi%20Atole\&fontSize=50\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35\&desc=Software%20%7C%20Blockchain%20%7C%20Web3%20Developer\&descAlignY=55\&descSize=16)" width="100%"/>
 
-<h2>✨ Welcome to My GitHub Profile ✨</h2>
+\<h2>✨ Welcome to My GitHub Profile ✨\</h2>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=22&duration=3000&pause=1000&color=C77D91&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer+%F0%9F%92%BB;Exploring+Blockchain+%26+Web3+%E2%9B%93;Java+%7C+React+%7C+Python;Building+Ideas+Into+Digital+Solutions+%F0%9F%9A%80" />
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Georgia&size=22&duration=3000&pause=1000&color=C77D91&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer+%F0%9F%92%BB;Exploring+Blockchain+%26+Web3+%E2%9B%93;Java+%7C+React+%7C+Python;Building+Ideas+Into+Digital+Solutions+%F0%9F%9A%80](https://readme-typing-svg.herokuapp.com?font=Georgia\&size=22\&duration=3000\&pause=1000\&color=C77D91\&center=true\&vCenter=true\&width=650\&lines=Aspiring+Software+Developer+%F0%9F%92%BB;Exploring+Blockchain+%26+Web3+%E2%9B%93;Java+%7C+React+%7C+Python;Building+Ideas+Into+Digital+Solutions+%F0%9F%9A%80)" />
 
-<p>
-<a href="https://sakshi-portfolio-tawny.vercel.app/">
-<a href="https://github.com/atolesakshi10-netizen">
-<img src="https://img.shields.io/badge/GITHUB-Profile-24292e?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+\<p> \<a href="[https://sakshi-portfolio-tawny.vercel.app/](https://sakshi-portfolio-tawny.vercel.app/)"> \<img src="[https://img.shields.io/badge/PORTFOLIO-Website-e8b4b8?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Website-e8b4b8?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a> \<a href="[https://github.com/atolesakshi10-netizen](https://github.com/atolesakshi10-netizen)"> \<img src="[https://img.shields.io/badge/GITHUB-Profile-24292e?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Profile-24292e?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \</p>
 
-</div>
+\</div>
 
 ---
 
@@ -36,29 +31,25 @@ I'm an aspiring Software Developer interested in building innovative application
 
 ## 💻 Technical Skills & Technologies
 
-<div align="center">
+\<div align="center">
 
 ### 👩‍💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
+\<img src="[https://skillicons.dev/icons?i=java,python,js,html,css](https://skillicons.dev/icons?i=java,python,js,html,css)" />
 
 ### ⚡ Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,spring" />
+\<img src="[https://skillicons.dev/icons?i=react,vite,tailwind,spring](https://skillicons.dev/icons?i=react,vite,tailwind,spring)" />
 
 ### ⛓️ Blockchain & Web3
 
-<img src="https://img.shields.io/badge/Blockchain-Technology-e8b4b8?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hyperledger-Fabric-2F3134?style=for-the-badge&logo=hyperledger&logoColor=white"/>
-<img src="https://img.shields.io/badge/MetaMask-Web3-F6851B?style=for-the-badge&logo=metamask&logoColor=white"/>
-<img src="https://img.shields.io/badge/IPFS-Decentralized%20Storage-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ethereum-Blockchain-627EEA?style=for-the-badge&logo=ethereum&logoColor=white"/>
+\<img src="[https://img.shields.io/badge/Blockchain-Technology-e8b4b8?style=for-the-badge](https://img.shields.io/badge/Blockchain-Technology-e8b4b8?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Hyperledger-Fabric-2F3134?style=for-the-badge&logo=hyperledger&logoColor=white](https://img.shields.io/badge/Hyperledger-Fabric-2F3134?style=for-the-badge\&logo=hyperledger\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MetaMask-Web3-F6851B?style=for-the-badge&logo=metamask&logoColor=white](https://img.shields.io/badge/MetaMask-Web3-F6851B?style=for-the-badge\&logo=metamask\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/IPFS-Decentralized%20Storage-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white](https://img.shields.io/badge/IPFS-Decentralized%20Storage-65C2CB?style=for-the-badge\&logo=ipfs\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Ethereum-Blockchain-627EEA?style=for-the-badge&logo=ethereum&logoColor=white](https://img.shields.io/badge/Ethereum-Blockchain-627EEA?style=for-the-badge\&logo=ethereum\&logoColor=white)"/>
 
 ### 🛠️ Developer Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,mysql,postman" />
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,docker,figma,mysql,postman](https://skillicons.dev/icons?i=git,github,vscode,docker,figma,mysql,postman)" />
 
-</div>
+\</div>
 
 ---
 
@@ -106,18 +97,18 @@ My personal portfolio showcasing my technical skills, projects and professional 
 
 ## 🌱 Currently Exploring
 
-<div align="center">
+\<div align="center">
 
-| Area | Technologies |
-|:---|:---|
-| Programming | Java, Python, JavaScript |
-| Web Development | React, HTML, CSS |
-| Backend | Spring Boot |
-| Blockchain | Hyperledger, Ethereum, MetaMask |
-| Decentralized Storage | IPFS |
-| Development Tools | Git, GitHub, Docker |
+| Area                  | Technologies                    |
+| :-------------------- | :------------------------------ |
+| Programming           | Java, Python, JavaScript        |
+| Web Development       | React, HTML, CSS                |
+| Backend               | Spring Boot                     |
+| Blockchain            | Hyperledger, Ethereum, MetaMask |
+| Decentralized Storage | IPFS                            |
+| Development Tools     | Git, GitHub, Docker             |
 
-</div>
+\</div>
 
 ---
 
@@ -133,28 +124,24 @@ My personal portfolio showcasing my technical skills, projects and professional 
 
 ## 🌐 Let's Connect
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/atolesakshi10-netizen">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<a href="[https://github.com/atolesakshi10-netizen](https://github.com/atolesakshi10-netizen)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<a href="https://sakshi-portfolio-tawny.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-E8B4B8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+\<a href="[https://sakshi-portfolio-tawny.vercel.app/](https://sakshi-portfolio-tawny.vercel.app/)"> \<img src="[https://img.shields.io/badge/Portfolio-E8B4B8?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-E8B4B8?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a>
 
-<!-- Add your LinkedIn profile URL here -->
+\<!-- Add your LinkedIn profile URL here -->
 
-</div>
+\</div>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### 🌸 Dream. Learn. Build. Innovate. 🌸
 
 *Building the future, one project at a time.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a0a0,50:e8b4b8,100:ffd6e7&height=110&section=footer" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:c9a0a0,50\:e8b4b8,100\:ffd6e7&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:c9a0a0,50\:e8b4b8,100\:ffd6e7\&height=110\&section=footer)" width="100%"/>
 
-</div>
+\</div>
