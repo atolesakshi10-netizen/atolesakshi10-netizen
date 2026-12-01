@@ -10,7 +10,7 @@
 
 <p>
 <a href="https://sakshi-portfolio-tawny.vercel.app/">
-<img src="https://img.shields.io/badge/PORTFOLIO-Rose%20Gold-e8b4b8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-Website-e8b4b8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 <a href="https://github.com/atolesakshi10-netizen">
 <img src="https://img.shields.io/badge/GITHUB-Profile-24292e?style=for-the-badge&logo=github&logoColor=white"/>
