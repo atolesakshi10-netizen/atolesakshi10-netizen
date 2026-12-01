@@ -1,20 +1,20 @@
-<!-- 🌸 Sakshi Atole | GitHub Profile README 🌸 -->
+<!-- 🌸 SAKSHI ATOLE | GITHUB PROFILE README -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e7,50:e8b4b8,100:c9a0a0&height=200&section=header&text=Sakshi%20Atole&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Software%20Developer&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffd6e7,50:e8b4b8,100:c9a0a0&height=200&section=header&text=Sakshi%20Atole&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20%7C%20Blockchain%20%7C%20Web3%20Developer&descAlignY=55&descSize=16" width="100%"/>
 
 <h2>✨ Welcome to My GitHub Profile ✨</h2>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=22&duration=3000&pause=1000&color=C77D91&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer+%F0%9F%92%BB;Java+%7C+React+%7C+Python;Exploring+Backend+Development+%F0%9F%9A%80;Learning+Something+New+Every+Day+%E2%9C%A8" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Georgia&size=22&duration=3000&pause=1000&color=C77D91&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer+%F0%9F%92%BB;Exploring+Blockchain+%26+Web3+%E2%9B%93;Java+%7C+React+%7C+Python;Building+Ideas+Into+Digital+Solutions+%F0%9F%9A%80" />
 
 <p>
-  <a href="https://sakshi-portfolio-tawny.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Rose%20Gold-e8a0a8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-  <a href="https://github.com/atolesakshi10-netizen">
-    <img src="https://img.shields.io/badge/GitHub-Profile-24292e?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://sakshi-portfolio-tawny.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Rose%20Gold-e8b4b8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+<a href="https://github.com/atolesakshi10-netizen">
+<img src="https://img.shields.io/badge/GITHUB-Profile-24292e?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 </p>
 
 </div>
@@ -25,32 +25,40 @@
 
 Hi! I'm **Sakshi Atole** 👋
 
-I'm an aspiring Software Developer passionate about programming, problem-solving and building creative digital solutions.
+I'm an aspiring Software Developer interested in building innovative applications, exploring Blockchain technology and developing practical digital solutions.
 
-- 💻 Exploring Java and Full-Stack Development.
-- ☕ Learning Object-Oriented Programming and Data Structures.
-- 🌐 Interested in React and Backend Technologies.
-- 🚀 Building projects and improving my development skills.
-- 🎯 Focused on continuous learning and practical experience.
-- ✨ Believe in learning by building!
+- 💻 Exploring Software and Full-Stack Development.
+- ☕ Learning Java, Object-Oriented Programming and DSA.
+- ⛓️ Exploring Blockchain, Web3 and Decentralized Applications.
+- 🔐 Interested in Decentralized Identity and Secure Data Storage.
+- 🌐 Exploring React, Backend Development and Cloud Technologies.
+- 🚀 Passionate about learning, experimenting and building projects.
 
 ---
 
-## 💻 Tech Stack & Tools
+## 💻 Technical Skills & Technologies
 
 <div align="center">
 
-### Programming Languages
+### 👩‍💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=java,python,js,html,css" />
 
-### Frameworks & Libraries
+### ⚡ Frameworks & Libraries
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,spring" />
 
-### Tools & Technologies
+### ⛓️ Blockchain & Web3
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,mysql" />
+<img src="https://img.shields.io/badge/Blockchain-Technology-e8b4b8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hyperledger-Fabric-2F3134?style=for-the-badge&logo=hyperledger&logoColor=white"/>
+<img src="https://img.shields.io/badge/MetaMask-Web3-F6851B?style=for-the-badge&logo=metamask&logoColor=white"/>
+<img src="https://img.shields.io/badge/IPFS-Decentralized%20Storage-65C2CB?style=for-the-badge&logo=ipfs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ethereum-Blockchain-627EEA?style=for-the-badge&logo=ethereum&logoColor=white"/>
+
+### 🛠️ Developer Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,mysql,postman" />
 
 </div>
 
@@ -58,32 +66,70 @@ I'm an aspiring Software Developer passionate about programming, problem-solving
 
 ## 🚀 Featured Projects
 
-### 1. Food Delivery Data Analysis
-📊 Python-based data analysis project involving CSV, JSON and SQL data.
+Here are some of the projects I have worked on or am developing.
 
-### 2. Subscription DApp
-⛓️ Decentralized subscription payment system using Blockchain.
+### 🏠 1. Rental Management System
 
-### 3. Personal Portfolio Website
-🌸 A personal portfolio showcasing my skills, projects and professional journey.
+A digital rental management solution designed to simplify property and rental-related management.
+
+**Focus:** Property management, rental records and digital workflows.
+
+### 🌱 2. Carbon Credit Management System
+
+A technology-driven project focused on carbon credit management, tracking and transparency.
+
+**Focus:** Sustainability, carbon credits and transparent digital records.
+
+### 🔐 3. IPFS Vault
+
+A decentralized storage project exploring secure file storage and retrieval using IPFS.
+
+**Focus:** IPFS, decentralized storage and data accessibility.
+
+### ⛓️ 4. Subscription DApp
+
+A decentralized subscription payment application using Blockchain technology.
+
+**Focus:** Decentralized applications and blockchain-based payments.
+
+### 📊 5. Food Delivery Data Analysis
+
+A Python-based data analysis project involving CSV, JSON and SQL data.
+
+**Focus:** Data processing, data integration and analysis.
+
+### 🌸 6. Personal Portfolio Website
+
+My personal portfolio showcasing my technical skills, projects and professional journey.
 
 🔗 [Visit My Portfolio](https://sakshi-portfolio-tawny.vercel.app/)
 
 ---
 
-## 📊 GitHub Statistics
+## 🌱 Currently Exploring
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=atolesakshi10-netizen&show_icons=true&theme=rose_pine&hide_border=true&border_radius=12" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atolesakshi10-netizen&layout=compact&theme=rose_pine&hide_border=true&border_radius=12" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=atolesakshi10-netizen&theme=rose-pine&hide_border=true&border_radius=12" />
+| Area | Technologies |
+|:---|:---|
+| Programming | Java, Python, JavaScript |
+| Web Development | React, HTML, CSS |
+| Backend | Spring Boot |
+| Blockchain | Hyperledger, Ethereum, MetaMask |
+| Decentralized Storage | IPFS |
+| Development Tools | Git, GitHub, Docker |
 
 </div>
+
+---
+
+## 🎯 My Developer Goals
+
+- Build scalable and practical software applications.
+- Strengthen problem-solving and DSA skills.
+- Explore Blockchain and Web3 development.
+- Learn advanced backend technologies.
+- Contribute to meaningful development projects.
 
 ---
 
@@ -99,7 +145,7 @@ I'm an aspiring Software Developer passionate about programming, problem-solving
 <img src="https://img.shields.io/badge/Portfolio-E8B4B8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-<!-- Add your LinkedIn URL here when ready -->
+<!-- Add your LinkedIn profile URL here -->
 
 </div>
 
@@ -107,8 +153,10 @@ I'm an aspiring Software Developer passionate about programming, problem-solving
 
 <div align="center">
 
-### 🌸 "Dream. Learn. Build. Repeat." 🌸
+### 🌸 Dream. Learn. Build. Innovate. 🌸
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a0a0,50:e8b4b8,100:ffd6e7&height=100&section=footer" width="100%"/>
+*Building the future, one project at a time.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a0a0,50:e8b4b8,100:ffd6e7&height=110&section=footer" width="100%"/>
 
 </div>
